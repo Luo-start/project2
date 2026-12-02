@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local virtual environments
+.venv/
+venv/
+
+# Course template and generated main PDF
+main.tex
+main.pdf
+
+# Original course materials
+task-sources/
+
+# Generated report PDF may be stale; submit the exported PDF separately
+report_complete.pdf
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
